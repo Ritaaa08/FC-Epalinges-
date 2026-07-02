@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 110" role="img" aria-label="Écusson du FC Epalinges">
+  <defs>
+    <clipPath id="shield">
+      <path d="M50 3 L95 13 V52 C95 78 76 95 50 104 C24 95 5 78 5 52 V13 Z"/>
+    </clipPath>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".18"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fond de l'écu -->
+  <path d="M50 3 L95 13 V52 C95 78 76 95 50 104 C24 95 5 78 5 52 V13 Z" fill="#faf9f6"/>
+
+  <g clip-path="url(#shield)">
+    <!-- Rayures rouges verticales -->
+    <rect x="5" y="0" width="15" height="110" fill="#c8102e"/>
+    <rect x="35" y="0" width="15" height="110" fill="#c8102e"/>
+    <rect x="65" y="0" width="15" height="110" fill="#c8102e"/>
+    <!-- Chef noir -->
+    <rect x="0" y="0" width="100" height="30" fill="#0c0c0e"/>
+    <rect x="0" y="30" width="100" height="2.6" fill="#1b6e41"/>
+    <!-- Bande verte de base -->
+    <rect x="0" y="82" width="100" height="28" fill="#1b6e41"/>
+    <rect x="0" y="82" width="100" height="2.4" fill="#0c0c0e"/>
+    <!-- Reflet -->
+    <path d="M50 3 L95 13 V52 C95 78 76 95 50 104 Z" fill="url(#sheen)"/>
+  </g>
+
+  <!-- FCE -->
+  <text x="50" y="24" text-anchor="middle" font-family="Anton, 'Arial Narrow', 'Helvetica Neue', sans-serif" font-size="19" letter-spacing="2.5" fill="#ffffff">FCE</text>
+
+  <!-- Ballon -->
+  <g transform="translate(50 58)">
+    <circle r="14.5" fill="#ffffff" stroke="#0c0c0e" stroke-width="2.4"/>
+    <polygon points="0,-6.4 6.1,-2 3.8,5.2 -3.8,5.2 -6.1,-2" fill="#0c0c0e"/>
+    <g stroke="#0c0c0e" stroke-width="1.7" stroke-linecap="round">
+      <line x1="0" y1="-6.4" x2="0" y2="-14.2"/>
+      <line x1="6.1" y1="-2" x2="13.6" y2="-4.6"/>
+      <line x1="-6.1" y1="-2" x2="-13.6" y2="-4.6"/>
+      <line x1="3.8" y1="5.2" x2="8.6" y2="11.6"/>
+      <line x1="-3.8" y1="5.2" x2="-8.6" y2="11.6"/>
+    </g>
+  </g>
+
+  <!-- 1962 -->
+  <text x="50" y="95.5" text-anchor="middle" font-family="Anton, 'Arial Narrow', 'Helvetica Neue', sans-serif" font-size="12" letter-spacing="3" fill="#ffffff">1962</text>
+
+  <!-- Contour -->
+  <path d="M50 3 L95 13 V52 C95 78 76 95 50 104 C24 95 5 78 5 52 V13 Z" fill="none" stroke="#0c0c0e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M50 6.2 L92 15.5 V51.8 C92 76 74.3 91.8 50 100.6 C25.7 91.8 8 76 8 51.8 V15.5 Z" fill="none" stroke="#ffffff" stroke-width="1.3" opacity=".55"/>
+</svg>

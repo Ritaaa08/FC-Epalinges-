@@ -1,0 +1,185 @@
+{
+  "categories": [
+    { "id": "actifs", "label": "Actifs", "color": "red" },
+    { "id": "juniors", "label": "Juniors", "color": "green" },
+    { "id": "ecole", "label": "École de foot", "color": "green" }
+  ],
+  "teams": [
+    {
+      "slug": "la-une",
+      "path": "les-equipes/la-une",
+      "name": "La Une",
+      "category": "actifs",
+      "categoryLabel": "Équipe active",
+      "tagline": "Le fer de lance du club",
+      "description": "La première équipe du FC Epalinges défend les couleurs du club dans le championnat vaudois. Intensité, fierté et esprit d'équipe à chaque match.",
+      "coachCount": 2,
+      "playerCount": 32,
+      "staff": [
+        { "name": "Rade Milicevic", "role": "Entraîneur", "creds": "Diplômé Jeunesse et Sport · Promotion 3ème ligue 2021 « Pep »" },
+        { "name": "Aleksandar Milicevic", "role": "Assistant", "creds": "Promotion 3ème ligue 2021 « Flex »" }
+      ],
+      "players": ["Mohamed Awes", "Senadin Begzadic", "Jean Birling", "Jeefry Buzangu", "Carlos Cea Calatayud", "Damir Cohadarevic", "Milijan Dangubic", "Risto Dangubic", "Giorgio Degola", "Luka Denda", "Joel Figueroa", "Jean-Claude Gereige", "Esteban Gil", "Fouad Hammad", "Serdar Hazal", "Nabil Imoussaten", "Noufal Khoumssi", "Matteo King", "Mattia La Reggina", "Léonard Loba", "Marco Malvaso", "Kevin Mann", "Mohamed Ndoye", "Aleksandar Petrovic", "Fabio Pinto Borrego", "Damien Rai", "Dario Sommer", "Zoran Stanic", "Patrick Joao Teixeira Borges", "Hani Mokhtar Terfaia", "Fabien Wicht", "David Zahnd"]
+    },
+    {
+      "slug": "la-deux",
+      "path": "les-equipes/la-deux",
+      "name": "La Deux",
+      "category": "actifs",
+      "categoryLabel": "Équipe active",
+      "tagline": "La relève des actifs",
+      "description": "La deuxième équipe du club, promue en 4ème ligue en 2022, où se forgent les talents de demain dans une ambiance de compétition et de camaraderie.",
+      "coachCount": 2,
+      "playerCount": 19,
+      "staff": [
+        { "name": "Simon Jacquat", "role": "Entraîneur", "creds": "Diplômé Jeunesse et Sport · Promotion 4ème ligue 2022" },
+        { "name": "Vasilije Kuzmanovic", "role": "Entraîneur", "creds": "Diplômé Jeunesse et Sport · Promotion 4ème ligue 2022" }
+      ],
+      "players": []
+    },
+    {
+      "slug": "juniors-b1",
+      "path": "les-equipes/juniors/juniors-b1",
+      "name": "Juniors B1",
+      "category": "juniors",
+      "categoryLabel": "Juniors · 15-16 ans",
+      "tagline": "Le sérieux de la compétition",
+      "description": "Les Juniors B1 franchissent un cap : tactique, intensité et esprit d'équipe au cœur de la formation palinzarde.",
+      "coachCount": 1,
+      "playerCount": 21,
+      "staff": [],
+      "players": []
+    },
+    {
+      "slug": "juniors-c1",
+      "path": "les-equipes/juniors/juniors-c1",
+      "name": "Juniors C1",
+      "category": "juniors",
+      "categoryLabel": "Juniors · 13-14 ans",
+      "tagline": "Champions du fair-play",
+      "description": "L'équipe de Noé Largey, entraîneur vaudois de l'année 2023, vainqueur du tournoi Graines de foot et du prix du fair-play. La fierté du club.",
+      "coachCount": 2,
+      "playerCount": 25,
+      "staff": [],
+      "players": []
+    },
+    {
+      "slug": "juniors-d1",
+      "path": "les-equipes/juniors/juniors-d1",
+      "name": "Juniors D1",
+      "category": "juniors",
+      "categoryLabel": "Juniors · 11-12 ans",
+      "tagline": "Apprendre en jouant",
+      "description": "Le football à 9 pour progresser : premières tactiques, premiers automatismes, toujours dans le plaisir.",
+      "coachCount": 3,
+      "playerCount": 15,
+      "staff": [],
+      "players": []
+    },
+    {
+      "slug": "juniors-d2",
+      "path": "les-equipes/juniors/juniors-d2",
+      "name": "Juniors D2",
+      "category": "juniors",
+      "categoryLabel": "Juniors · 11-12 ans",
+      "tagline": "Apprendre en jouant",
+      "description": "La deuxième équipe D du club : technique, esprit d'équipe et sourires garantis, match après match.",
+      "coachCount": 2,
+      "playerCount": 14,
+      "staff": [],
+      "players": []
+    },
+    {
+      "slug": "juniors-d3",
+      "path": "les-equipes/juniors/juniors-d3",
+      "name": "Juniors D3",
+      "category": "juniors",
+      "categoryLabel": "Juniors · 11-12 ans",
+      "tagline": "Apprendre en jouant",
+      "description": "La troisième équipe D : chacun joue, chacun progresse, chacun compte.",
+      "coachCount": 2,
+      "playerCount": 15,
+      "staff": [],
+      "players": []
+    },
+    {
+      "slug": "juniors-d7",
+      "path": "les-equipes/juniors/juniors-d7",
+      "name": "Juniors D à 7",
+      "category": "juniors",
+      "categoryLabel": "Juniors · 11-12 ans",
+      "tagline": "Le foot à 7, l'esprit d'équipe en grand",
+      "description": "Le format à 7 joueurs : plus de touches de balle, plus d'occasions, plus de progression pour chacun.",
+      "coachCount": 2,
+      "playerCount": 13,
+      "staff": [],
+      "players": []
+    },
+    {
+      "slug": "juniors-e1",
+      "path": "les-equipes/juniors/juniors-e1",
+      "name": "Juniors E1",
+      "category": "juniors",
+      "categoryLabel": "Juniors · 9-10 ans",
+      "tagline": "La technique avant tout",
+      "description": "Le football à 7 pour apprendre les fondamentaux : conduite de balle, passes et surtout beaucoup de plaisir.",
+      "coachCount": 2,
+      "playerCount": 14,
+      "staff": [],
+      "players": []
+    },
+    {
+      "slug": "juniors-e2",
+      "path": "les-equipes/juniors/juniors-e2",
+      "name": "Juniors E2",
+      "category": "juniors",
+      "categoryLabel": "Juniors · 9-10 ans",
+      "tagline": "La technique avant tout",
+      "description": "La deuxième équipe E grandit ballon au pied, encadrée par de jeunes entraîneurs du club.",
+      "coachCount": 2,
+      "playerCount": 15,
+      "staff": [],
+      "players": []
+    },
+    {
+      "slug": "juniors-e3",
+      "path": "les-equipes/juniors/juniors-e3",
+      "name": "Juniors E3",
+      "category": "juniors",
+      "categoryLabel": "Juniors · 9-10 ans",
+      "tagline": "La technique avant tout",
+      "description": "La troisième équipe E : les fondamentaux du jeu dans la bonne humeur, sur nos deux terrains.",
+      "coachCount": 1,
+      "playerCount": 15,
+      "staff": [],
+      "players": []
+    },
+    {
+      "slug": "juniors-f",
+      "path": "les-equipes/juniors/juniors-f",
+      "name": "Juniors F",
+      "category": "juniors",
+      "categoryLabel": "Juniors · 7-8 ans",
+      "tagline": "Les premiers pas",
+      "description": "Une quarantaine d'enfants découvrent le football dans la bonne humeur : jeux, petits matchs et grands sourires chaque semaine.",
+      "coachCount": 8,
+      "playerCount": 40,
+      "staff": [],
+      "players": []
+    },
+    {
+      "slug": "ecole-des-oisons",
+      "path": "les-equipes/juniors/ecole-des-oisons",
+      "name": "École des oisons",
+      "shortName": "École de foot (Juniors G)",
+      "category": "ecole",
+      "categoryLabel": "École de foot · Juniors G · dès 5 ans",
+      "tagline": "Là où tout commence",
+      "description": "L'école de football du FC Epalinges, ce sont les Juniors G : les tout-petits touchent leurs premiers ballons, encadrés avec patience et enthousiasme.",
+      "coachCount": 8,
+      "playerCount": 12,
+      "staff": [],
+      "players": []
+    }
+  ]
+}

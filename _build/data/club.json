@@ -1,0 +1,805 @@
+{
+  "name": "FC Epalinges",
+  "motto": "Soyons fiers de nos couleurs !",
+  "founded": 1962,
+  "url": "https://fcepalinges.ch",
+  "stats": {
+    "teams": 13,
+    "players": 300,
+    "coaches": 30
+  },
+  "award": "Club de l'année 2023 — Mérites Sportifs Vaudois",
+  "contact": {
+    "name": "Sandrine Botti",
+    "role": "Secrétariat, inscriptions et events",
+    "email": "sandrinebotti@yahoo.fr",
+    "phone": "079 674 02 05",
+    "phoneIntl": "+41796740205"
+  },
+  "links": {
+    "acvf": "https://matchcenter-acvf.football.ch/default.aspx?v=1069&oid=16&lng=2&a=rr",
+    "shop": "https://soccersport.ch/pages/partner-vereine/fc-epalinges.php"
+  },
+  "grounds": [
+    {
+      "name": "Terrain de la Croix-Blanche",
+      "address": "Place de la Croix-Blanche, 1066 Epalinges",
+      "mapQuery": "Place+de+la+Croix-Blanche+Epalinges"
+    },
+    {
+      "name": "Terrain du Bois de la Chapelle",
+      "address": "Chemin du Bois-de-la-Chapelle 3, 1066 Epalinges",
+      "mapQuery": "Chemin+du+Bois-de-la-Chapelle+3+Epalinges"
+    }
+  ],
+  "committee": [
+    {
+      "name": "Jean-Marie Perret",
+      "role": "Président du club",
+      "creds": "Fondateur du projet « On s'en foot »"
+    },
+    {
+      "name": "Bryan Martins",
+      "role": "Responsable juniors B à A",
+      "creds": ""
+    },
+    {
+      "name": "Fabio Stefanelli",
+      "role": "Responsable juniors F et G",
+      "creds": ""
+    },
+    {
+      "name": "Sandrine Botti",
+      "role": "Secrétariat, inscriptions et events",
+      "creds": ""
+    },
+    {
+      "name": "Henning Meyer",
+      "role": "Trésorier",
+      "creds": ""
+    }
+  ],
+  "presidents": [
+    {
+      "period": "Dès 2020",
+      "name": "Jean-Marie Perret"
+    },
+    {
+      "period": "2015 – 2020",
+      "name": "Karim Bouzourène"
+    },
+    {
+      "period": "2006 – 2015",
+      "name": "Martial Diserens"
+    },
+    {
+      "period": "2002 – 2006",
+      "name": "Yvon Legendre"
+    },
+    {
+      "period": "1999 – 2002",
+      "name": "Manfred Füeg"
+    },
+    {
+      "period": "1986 – 1999",
+      "name": "Jean Quévit"
+    },
+    {
+      "period": "1984 – 1986",
+      "name": "Hervé Detrey"
+    },
+    {
+      "period": "1982 – 1984",
+      "name": "Frédy Roth"
+    },
+    {
+      "period": "1981 – 1982",
+      "name": "Jean-Jacques John"
+    },
+    {
+      "period": "1979 – 1981",
+      "name": "Jean-François Dubuis"
+    },
+    {
+      "period": "1975 – 1979",
+      "name": "Etienne Freymond"
+    },
+    {
+      "period": "1964 – 1975",
+      "name": "Daniel Christen"
+    },
+    {
+      "period": "1964 – 1975",
+      "name": "Guy Delessert"
+    }
+  ],
+  "coaches": [
+    {
+      "name": "Aleksandar Milicevic",
+      "role": "Assistant",
+      "creds": "Promotion 3ème ligue 2021 « Flex »"
+    },
+    {
+      "name": "Alexandre Fattet",
+      "role": "Entraîneur",
+      "creds": "Diplômé Jeunesse et Sport"
+    },
+    {
+      "name": "Bruno Da Crouz",
+      "role": "Entraîneur",
+      "creds": ""
+    },
+    {
+      "name": "Carlos Da Silva",
+      "role": "Entraîneur",
+      "creds": "« Meilleur cantinier du monde et sa région »"
+    },
+    {
+      "name": "Cheikh Ngom",
+      "role": "Entraîneur",
+      "creds": "Diplômé Jeunesse et Sport"
+    },
+    {
+      "name": "Danilo Meyer",
+      "role": "Entraîneur",
+      "creds": "Diplômé Jeunesse et Sport"
+    },
+    {
+      "name": "Diego Guerra",
+      "role": "Coach",
+      "creds": "Joue avec les Juniors B1"
+    },
+    {
+      "name": "Evan Dantas",
+      "role": "Entraîneur",
+      "creds": ""
+    },
+    {
+      "name": "Fabien Champion",
+      "role": "Entraîneur",
+      "creds": "Coach Sportif · Joue en 2ème ligue"
+    },
+    {
+      "name": "Fabio Stefanelli",
+      "role": "Entraîneur",
+      "creds": "Diplômé Jeunesse et Sport · Joue en 4ème ligue"
+    },
+    {
+      "name": "Ghazi Kardous",
+      "role": "Entraîneur",
+      "creds": ""
+    },
+    {
+      "name": "James Akimana",
+      "role": "Entraîneur",
+      "creds": ""
+    },
+    {
+      "name": "Jean-Marie Perret",
+      "role": "Entraîneur",
+      "creds": "Diplômé Jeunesse et Sport"
+    },
+    {
+      "name": "Kilian Porchet",
+      "role": "Entraîneur",
+      "creds": "Joue avec La Deux"
+    },
+    {
+      "name": "Kosta Jaksic",
+      "role": "Entraîneur",
+      "creds": ""
+    },
+    {
+      "name": "Léo Prado",
+      "role": "Assistant",
+      "creds": "Diplômé Jeunesse et Sport"
+    },
+    {
+      "name": "Loïc Martignier",
+      "role": "Entraîneur",
+      "creds": ""
+    },
+    {
+      "name": "Luca Minerva",
+      "role": "Coach",
+      "creds": "Joue avec les Juniors B1"
+    },
+    {
+      "name": "Matteo Stefanelli",
+      "role": "Entraîneur",
+      "creds": "Diplômé Jeunesse et Sport"
+    },
+    {
+      "name": "Mounir Dhibi",
+      "role": "Entraîneur",
+      "creds": ""
+    },
+    {
+      "name": "Noah Gilliand",
+      "role": "Coach",
+      "creds": ""
+    },
+    {
+      "name": "Noé Largey",
+      "role": "Entraîneur",
+      "creds": "Diplômé Jeunesse et Sport · Vainqueur finale Graine de foot 2023 + Fair-Play · Entraîneur Vaudois de l'année 2023 ACVF · Joue en 2ème ligue"
+    },
+    {
+      "name": "Rade Milicevic",
+      "role": "Entraîneur",
+      "creds": "Diplômé Jeunesse et Sport · Promotion 3ème ligue 2021 « Pep »"
+    },
+    {
+      "name": "Rayan Hihi",
+      "role": "Entraîneur",
+      "creds": "Diplômé Jeunesse et Sport · Joue avec La Deux"
+    },
+    {
+      "name": "Salomé Franz",
+      "role": "Coach",
+      "creds": "Joue en 1ère ligue"
+    },
+    {
+      "name": "Selim Benyacoub",
+      "role": "Coach",
+      "creds": ""
+    },
+    {
+      "name": "Simon Jacquat",
+      "role": "Entraîneur",
+      "creds": "Diplômé Jeunesse et Sport · Promotion 4ème ligue 2022"
+    },
+    {
+      "name": "Stéphane Binggeli",
+      "role": "Entraîneur",
+      "creds": "Diplômé Jeunesse et Sport"
+    },
+    {
+      "name": "Tarik Lakhouitri",
+      "role": "Entraîneur",
+      "creds": ""
+    },
+    {
+      "name": "Vasilije Kuzmanovic",
+      "role": "Entraîneur",
+      "creds": "Diplômé Jeunesse et Sport · Promotion 4ème ligue 2022"
+    }
+  ],
+  "sponsors": [
+    {
+      "name": "Banque Cantonale Vaudoise (BCV)",
+      "short": "BCV",
+      "url": "https://www.bcv.ch",
+      "logo": "sponsors/bcv.webp"
+    },
+    {
+      "name": "Migros",
+      "short": "Migros",
+      "url": "https://www.migros.ch",
+      "logo": "sponsors/migros.webp"
+    },
+    {
+      "name": "Raiffeisen",
+      "short": "Raiffeisen",
+      "url": "https://www.raiffeisen.ch",
+      "logo": "sponsors/raiffeisen.webp"
+    },
+    {
+      "name": "Bechtle",
+      "short": "Bechtle",
+      "url": "https://www.bechtle.com/ch",
+      "logo": "sponsors/bechtle.webp"
+    },
+    {
+      "name": "Blaser Peinture",
+      "short": "Blaser Peinture",
+      "url": "",
+      "logo": "sponsors/blaser.webp"
+    },
+    {
+      "name": "Boucherie Maillefer",
+      "short": "Boucherie Maillefer",
+      "url": "",
+      "logo": "sponsors/maillefer.webp"
+    },
+    {
+      "name": "Damatec Stores",
+      "short": "Damatec Stores",
+      "url": "",
+      "logo": "sponsors/damatec.webp"
+    },
+    {
+      "name": "Hot Sauce",
+      "short": "Hot Sauce",
+      "url": "",
+      "logo": "sponsors/hotsauce.webp"
+    },
+    {
+      "name": "Renovas",
+      "short": "Renovas",
+      "url": "",
+      "logo": "sponsors/renovas.webp"
+    }
+  ],
+  "press": [
+    {
+      "title": "Le FC Epalinges désigné club de l'année 2023",
+      "source": "Mérites Sportifs Vaudois · La Télé",
+      "text": "Désigné club de l'année 2023 aux Mérites Sportifs Vaudois, notamment grâce à ses initiatives pour l'inclusion des personnes en situation de handicap avec le projet « On s'en foot ».",
+      "image": "press/club-annee.webp",
+      "url": "https://fcepalinges.ch/le-fc-epalinges-designe-club-de-lannee-2023/"
+    },
+    {
+      "title": "Un coach du FC Epalinges nommé entraîneur vaudois de l'année",
+      "source": "Commune d'Epalinges · ACVF",
+      "text": "Après la finale du tournoi Graines de foot et le prix du fair-play, le coach Noé Largey a reçu le titre d'entraîneur vaudois de l'année.",
+      "image": "press/noe-largey.webp",
+      "url": "https://fcepalinges.ch/un-coach-du-fc-epalinges-nomme-entraineur-vaudois-de-lannee/"
+    },
+    {
+      "title": "Double récompense pour le FC Epalinges",
+      "source": "24 Heures",
+      "text": "Preuve que l'on peut gagner en étant fair-play : en plus de remporter le tournoi des juniors D, l'équipe de Noé Largey a été de loin la plus respectueuse.",
+      "image": "press/double-recompense.webp",
+      "url": "https://fcepalinges.ch/double-recompense-pour-le-fc-epalinges/"
+    },
+    {
+      "title": "Le FC Espérance défie les députés vaudois",
+      "source": "La Télé · Info Vaud",
+      "text": "À Epalinges, le FC Espérance a défié l'équipe du Grand Conseil vaudois lors d'un match aux couleurs de la tolérance et de l'intégration.",
+      "image": "press/la-tele.webp",
+      "url": "https://www.24heures.ch/football-le-fc-esperance-face-au-fc-gand-conseil-a-lausanne-449254013092"
+    },
+    {
+      "title": "Au FC Epalinges, « on s'en foot » des différences",
+      "source": "La Télé · Diversité",
+      "text": "Un tournoi de football organisé comme une ode à la magie du sport et à la différence, ouvrant le jeu aux personnes en situation de handicap.",
+      "image": "press/diversite.webp",
+      "url": "https://www.youtube.com/watch?v=23uEPaLcREE"
+    }
+  ],
+  "history": {
+    "intro": "Le FC Epalinges a été créé en 1962 à l'initiative d'une bande de copains. Cette origine villageoise lui a longtemps permis le développement harmonieux de ceux qui recherchent avant tout l'amitié et l'esprit sportif dans le vrai sens du terme.",
+    "continuation": "Depuis quelque temps, cependant, l'intrusion de certaines notions de « modernité » dans le monde du sport amateur rend cette recherche plus difficile. Mais même dans ces difficultés, le FC Epalinges tient à maintenir un cap : permettre la pratique du football dans de bonnes conditions au plus grand nombre possible de jeunes de la commune et des environs."
+  },
+  "charters": {
+    "intro": "Depuis sa création en 1962, le FC Epalinges a toujours eu le souci du fair-play. Le club demande à tout joueur, ainsi qu'à ses parents, le respect des chartes du club.",
+    "junior": [
+      "Comme joueur d'une équipe, je participe dans toute la mesure du possible à toutes ses activités.",
+      "Je m'engage pour une saison (d'août à juillet de l'année suivante). En cas de démission, je l'annonce oralement à mon entraîneur, puis par écrit aux responsables du club, pour la fin de la saison (fin mai – mi-juin).",
+      "Je salue mon entraîneur, les responsables du club, mes coéquipiers ainsi que les parents présents.",
+      "Je m'exprime de manière polie et ne dis pas de gros mots.",
+      "Je respecte l'adversaire, l'arbitre ainsi que mes partenaires.",
+      "Je prends soin du matériel et participe au maintien en bon état des installations mises à disposition.",
+      "J'arrive à l'heure aux rendez-vous.",
+      "Je suis prêt sur le terrain à l'heure prévue pour le début de l'entraînement.",
+      "En cas d'absence ou de retard prévisible, j'avertis l'entraîneur à l'avance. En cas d'imprévu, je prends contact personnellement avec lui dès que je suis en mesure de le faire.",
+      "Je suis discipliné au cours des activités. Je respecte l'entraîneur, l'écoute attentivement et suis ses consignes.",
+      "Je donne tout ce que je peux sur le terrain et joue pour l'équipe.",
+      "J'ai tout le matériel exigé pour l'entraînement ou le match. Mes chaussures sont propres.",
+      "Je n'entre pas au vestiaire avec mes chaussures de football sales.",
+      "Je me douche après chaque activité (dès l'âge des premières compétitions).",
+      "En période froide ou par temps pluvieux, je m'équipe en conséquence (training, k-way, gants, etc.).",
+      "Je ne fume pas et ne consomme pas d'alcool ni de stupéfiants.",
+      "Partout, à domicile ou en déplacement, je me comporte en personne responsable, faisant honneur à mon club et à ma ville."
+    ],
+    "coach": [
+      "Je veille à adopter un comportement sportif, positif et constructif. En toutes circonstances, je fais preuve de respect envers les joueurs.",
+      "Je suis ponctuel.",
+      "Je respecte et fais respecter la charte du junior.",
+      "J'assure personnellement les entraînements, le coaching pendant les matches et les tournois. En cas d'absence, je me fais remplacer et en avise le responsable technique.",
+      "Je prépare mes entraînements en privilégiant l'usage du ballon et le jeu, et en veillant à maintenir les joueurs en action.",
+      "Comme éducateur, j'explique, démontre, corrige et encourage. Pour être crédible, je m'abstiens de fumer lorsque je suis en présence de mes joueurs.",
+      "En tenant compte du contingent à disposition, je m'efforce de faire participer au match tous les joueurs présents.",
+      "Je rencontre les parents en début de saison pour me présenter, annoncer mes objectifs, mes exigences et mes demandes.",
+      "En cas de renvoi d'un entraînement ou d'un match, j'avise les joueurs ainsi que toutes les personnes concernées (responsable technique, arbitre, cantinier, responsable des terrains, etc.).",
+      "En cas de problème avec un junior, j'en informe au besoin les parents.",
+      "Je participe aux séances organisées par le responsable technique ou le comité.",
+      "Je participe dans toute la mesure possible aux manifestations organisées par le club.",
+      "Je suis responsable du matériel et de l'équipement de l'équipe fournis en début de saison.",
+      "En fin de tour, je transmets au coach J+S un décompte précis des présences et à l'ACVF le rapport exigé.",
+      "En cas de difficultés, je sollicite le responsable technique et/ou le comité."
+    ],
+    "parents": [
+      "Nous respectons et faisons respecter par notre enfant la charte du junior.",
+      "Le football étant un sport de groupe, nous nous engageons à favoriser la participation de notre enfant aux activités de son équipe.",
+      "En tant que supporters de l'équipe de notre enfant, nous encourageons le groupe, mais ne nous substituons pas à l'entraîneur dans sa fonction.",
+      "En cas d'incompréhension, d'insatisfaction ou de questions, nous en parlons avec l'entraîneur, éventuellement avec le comité du club.",
+      "Nous nous engageons à payer les cotisations à l'échéance.",
+      "Dans la mesure de nos possibilités, nous nous engageons à participer aux actions, manifestations et autres recherches de soutien matériel ou financier du club.",
+      "Pour autant que nous ayons un véhicule à disposition, nous participons solidairement aux transports de l'équipe pour les matches et tournois à l'extérieur."
+    ]
+  },
+  "statutes": {
+    "adopted": "Statuts adoptés lors de l'assemblée générale ordinaire du 14 septembre 2015 (fait à Epalinges le 15 septembre 2015).",
+    "sections": [
+      {
+        "title": "Généralités",
+        "articles": [
+          {
+            "num": "Article 1",
+            "text": "Le Football-Club Epalinges (sigle « FCE » ou « le Club ») est une association au sens des articles 60 et suivants du Code Civil Suisse. Il a pour but la pratique du football. Il s'engage à observer une stricte neutralité confessionnelle et politique. Le FCE a son siège à Epalinges."
+          },
+          {
+            "num": "Article 2 — Affiliation",
+            "text": "Le FCE est affilié à l'ASF, à l'ACVF, à la FIFA et à l'UEFA, dont il respecte les statuts."
+          },
+          {
+            "num": "Article 3 — Organes",
+            "text": "Le Club comprend : l'assemblée générale ; le comité central ; les comités des sections ; les vérificateurs des comptes."
+          },
+          {
+            "num": "Article 4",
+            "text": "L'exercice annuel commence le 1er juillet et se termine le 30 juin de l'année suivante."
+          }
+        ]
+      },
+      {
+        "title": "Membres",
+        "articles": [
+          {
+            "num": "Article 5",
+            "text": "Le FCE comprend : des présidents d'honneur ; des membres d'honneur ; des membres honoraires ; des membres actifs ; des membres juniors ; des membres passifs et supporters ; des membres de la confrérie."
+          },
+          {
+            "num": "Article 6 — Présidents et membres d'honneur et honoraires",
+            "text": "Sur proposition du comité central, l'assemblée générale peut décerner le titre de président ou membre d'honneur à toute personne ayant rendu des services méritoires au Club ou au football. Le titre de membre honoraire est accordé à tout membre quittant l'association après 10 ans d'activité sportive."
+          },
+          {
+            "num": "Article 7 — Membres actifs",
+            "text": "Est membre actif tout joueur qui n'est pas membre junior, ainsi que les membres du comité central, des comités des sections et des commissions nommées par le comité central."
+          },
+          {
+            "num": "Article 8 — Membres juniors",
+            "text": "Sont membres juniors tous les joueurs des catégories A à F, ainsi que les participants à l'école de football."
+          },
+          {
+            "num": "Article 9 — Membres passifs, supporters et confrères",
+            "text": "Anciens actifs ou personnes agréées appuyant financièrement le Club. Si la contribution atteint le minimum annuel fixé, la carte donne droit à l'entrée gratuite aux matches du FCE à Epalinges. Les membres de la Confrérie versent un montant annuel fixé par contrat et bénéficient d'entrées gratuites pour deux personnes aux matches de championnat et amicaux joués à Epalinges."
+          },
+          {
+            "num": "Article 10 — Demande d'admission",
+            "text": "Demande écrite au comité central qui statue. Le membre s'engage à respecter les chartes du club. Pour les juniors, signature des parents/représentants légaux requise. Une finance d'inscription est perçue (passeport)."
+          },
+          {
+            "num": "Article 11 — Cotisation",
+            "text": "Les membres actifs et juniors paient une cotisation fixée chaque année par l'assemblée générale."
+          },
+          {
+            "num": "Article 12 — Démission",
+            "text": "Donnée par écrit au comité central, en tout temps. Sauf circonstances particulières, la cotisation de l'exercice en cours reste due. Le recouvrement reste réservé (art. 73 CCS), notamment amendes, matériel et cotisations en cas de départ."
+          },
+          {
+            "num": "Article 13 — Radiation",
+            "text": "Tout membre n'ayant pas réglé ses obligations financières peut être radié par le comité central, après avertissement par lettre recommandée."
+          },
+          {
+            "num": "Article 14 — Exclusion",
+            "text": "Peut être prononcée sans indication de motifs envers un membre nuisant au bon renom et aux intérêts du Club. Recours possible à l'assemblée générale, sans effet suspensif. Sauf arbitraire, la décision ne peut donner lieu à une action en justice (art. 72 CCS)."
+          },
+          {
+            "num": "Article 15 — Droit des membres",
+            "text": "Droit de vote pour présidents/membres d'honneur et honoraires, membres des comités et commissions, membres actifs et juniors de 16 ans et plus. Les juniors de moins de 16 ans sont représentés par leurs parents (une voix par famille). Membres passifs, supporters et confrères : voix consultative. Les membres sont déchargés de toute responsabilité personnelle quant aux engagements du Club."
+          }
+        ]
+      },
+      {
+        "title": "Assemblée générale",
+        "articles": [
+          {
+            "num": "Article 16 — AG ordinaire",
+            "text": "Se réunit à la fin de la saison (en principe fin juin). Statue sur : budget, comptes et gestion ; élection du comité central, des comités de sections et des vérificateurs ; fixation des cotisations et de la finance d'inscription ; propositions individuelles ; approbation des statuts."
+          },
+          {
+            "num": "Article 17 — Votations et élections",
+            "text": "À la majorité des votes exprimés, à main levée ou à bulletin secret sur demande de cinq membres. Élections : majorité absolue au 1er tour, relative au 2e. Sont élus à leur poste : président central, présidents de sections, trésorier, vérificateurs. Les autres membres peuvent être élus en bloc. Candidatures (président central, présidents de sections, trésorier) à annoncer par écrit 10 jours avant l'AG."
+          },
+          {
+            "num": "Article 18 — AG extraordinaire",
+            "text": "Convoquée en tout temps par le comité central ou par un cinquième au moins des membres ayant droit de vote (réunion dans le mois). Convocation au plus tard 15 jours avant la date."
+          },
+          {
+            "num": "Article 19 — Moyens de convocation",
+            "text": "AG ordinaire et extraordinaire valablement convoquées par courrier postal ou tout moyen électronique reconnu."
+          }
+        ]
+      },
+      {
+        "title": "Comité central",
+        "articles": [
+          {
+            "num": "Article 20 — Composition",
+            "text": "Cinq à neuf membres, élus pour un an et rééligibles. Un membre du comité de la Confrérie peut être délégué à titre consultatif (réciprocité assurée). Les présidents des sections font partie du comité central."
+          },
+          {
+            "num": "Article 21 — Vacances",
+            "text": "Poste vacant pouvant être coopté, sous réserve de ratification par la prochaine AG — sauf pour le président ou le trésorier (AG extraordinaire requise)."
+          },
+          {
+            "num": "Article 22 — Attributions",
+            "text": "Réalisation des buts statutaires ; gestion des affaires courantes et des biens ; engagement du personnel ; convocation et préparation des AG ; règlements ; relations avec les autres associations ; nomination des commissions ; représentation du Club ; décision sur les admissions ; radiations et exclusions ; désignation des représentants."
+          },
+          {
+            "num": "Article 23 — Signature",
+            "text": "Signature collective à deux : président (ou remplaçant) + un autre membre du comité central. Signature unique possible pour le trésorier (paiements)."
+          },
+          {
+            "num": "Article 24 — Cotisations",
+            "text": "Les membres des comités sont exonérés du paiement des cotisations."
+          }
+        ]
+      },
+      {
+        "title": "Vérificateurs des comptes",
+        "articles": [
+          {
+            "num": "Article 25",
+            "text": "Élus chaque année par l'AG, rééligibles au maximum 2 fois."
+          }
+        ]
+      },
+      {
+        "title": "Comités des sections",
+        "articles": [
+          {
+            "num": "Article 26 — Composition",
+            "text": "3 à 7 membres. Présidents nommés par l'AG pour 1 an, rééligibles. Autres membres élus en bloc, rééligibles. Des assemblées de section peuvent débattre des sujets propres à la section."
+          },
+          {
+            "num": "Article 27 — Attributions",
+            "text": "Veillent à la bonne marche de la section. Le président de section la représente au comité central et y rend compte des activités."
+          },
+          {
+            "num": "Article 28 — Signatures",
+            "text": "Les présidents de sections ne peuvent engager le Club sans l'accord écrit du comité central."
+          }
+        ]
+      },
+      {
+        "title": "Recettes",
+        "articles": [
+          {
+            "num": "Article 29",
+            "text": "Ressources du club : cotisations et subventions communales ; bénéfice des manifestations et buvettes ; dons de tiers et sponsors."
+          }
+        ]
+      },
+      {
+        "title": "Modifications & dissolution",
+        "articles": [
+          {
+            "num": "Article 30 — Modifications des statuts",
+            "text": "Adoptées par l'AG à la majorité des deux tiers des membres présents. Proposition étudiée par une commission désignée par le comité central, portée à l'ordre du jour avec la convocation."
+          },
+          {
+            "num": "Article 31 — Dissolution",
+            "text": "Décision des trois quarts des votes exprimés par une AG réunissant au moins deux tiers des membres. À défaut de quorum, nouvelle AG dans les 30 jours statuant à la majorité simple. Solde actif éventuel remis à une association poursuivant les mêmes buts, ou à défaut à la Commune d'Epalinges pour une association palinzarde active dans le sport."
+          }
+        ]
+      }
+    ]
+  },
+  "training": {
+    "season": "2026-2027",
+    "tour": "Tour 1",
+    "note": "Les entraînements se déroulent sur nos deux sites : la Croix-Blanche et le Bois de la Chapelle. Le plan officiel (PDF) précise le terrain exact par séance.",
+    "schedule": [
+      {
+        "team": "La Une",
+        "slug": "la-une",
+        "sessions": [
+          [
+            "Mardi",
+            "19:30 - 21:00"
+          ],
+          [
+            "Jeudi",
+            "19:30 - 21:00"
+          ]
+        ]
+      },
+      {
+        "team": "La Deux",
+        "slug": "la-deux",
+        "sessions": [
+          [
+            "Mercredi",
+            "20:00 - 21:30"
+          ],
+          [
+            "Vendredi",
+            "20:00 - 21:30"
+          ]
+        ]
+      },
+      {
+        "team": "Juniors B1",
+        "slug": "juniors-b1",
+        "sessions": [
+          [
+            "Lundi",
+            "18:15 - 19:45"
+          ],
+          [
+            "Mardi",
+            "18:15 - 19:45"
+          ],
+          [
+            "Jeudi",
+            "18:15 - 19:45"
+          ]
+        ]
+      },
+      {
+        "team": "Juniors C1",
+        "slug": "juniors-c1",
+        "sessions": [
+          [
+            "Lundi",
+            "18:15 - 19:45"
+          ],
+          [
+            "Mercredi",
+            "18:15 - 19:45"
+          ],
+          [
+            "Vendredi",
+            "18:15 - 19:45"
+          ]
+        ]
+      },
+      {
+        "team": "Juniors D1",
+        "slug": "juniors-d1",
+        "sessions": [
+          [
+            "Mardi",
+            "18:15 - 19:45"
+          ],
+          [
+            "Jeudi",
+            "18:15 - 19:45"
+          ]
+        ]
+      },
+      {
+        "team": "Juniors D2",
+        "slug": "juniors-d2",
+        "sessions": [
+          [
+            "Lundi",
+            "17:45 - 19:15"
+          ],
+          [
+            "Mercredi",
+            "17:30 - 19:00"
+          ]
+        ]
+      },
+      {
+        "team": "Juniors D3",
+        "slug": "juniors-d3",
+        "sessions": [
+          [
+            "Mardi",
+            "17:45 - 19:15"
+          ],
+          [
+            "Jeudi",
+            "17:45 - 19:15"
+          ]
+        ]
+      },
+      {
+        "team": "Juniors D à 7",
+        "slug": "juniors-d7",
+        "sessions": [
+          [
+            "Mardi",
+            "18:15 - 19:45"
+          ],
+          [
+            "Jeudi",
+            "18:15 - 19:45"
+          ]
+        ]
+      },
+      {
+        "team": "Juniors E1",
+        "slug": "juniors-e1",
+        "sessions": [
+          [
+            "Mercredi",
+            "18:15 - 19:45"
+          ],
+          [
+            "Vendredi",
+            "18:15 - 19:45"
+          ]
+        ]
+      },
+      {
+        "team": "Juniors E2",
+        "slug": "juniors-e2",
+        "sessions": [
+          [
+            "Mercredi",
+            "18:15 - 19:45"
+          ],
+          [
+            "Vendredi",
+            "18:15 - 19:45"
+          ]
+        ]
+      },
+      {
+        "team": "Juniors E3",
+        "slug": "juniors-e3",
+        "sessions": [
+          [
+            "Mercredi",
+            "18:15 - 19:45"
+          ],
+          [
+            "Vendredi",
+            "18:15 - 19:45"
+          ]
+        ]
+      },
+      {
+        "team": "Juniors F « Les Jars »",
+        "slug": "juniors-f",
+        "sessions": [
+          [
+            "Jeudi",
+            "17:30 - 18:45"
+          ],
+          [
+            "Samedi",
+            "10:00 - 11:15"
+          ]
+        ]
+      },
+      {
+        "team": "École des oisons (Juniors G)",
+        "slug": "ecole-des-oisons",
+        "sessions": [
+          [
+            "Samedi",
+            "10:00 - 11:15"
+          ]
+        ]
+      }
+    ],
+    "contacts": [
+      {
+        "scope": "Actifs (Une & Deux)",
+        "name": "Jean-Marie Perret",
+        "phone": "079 221 05 17",
+        "phoneIntl": "+41792210517",
+        "email": "jm@fcepalinges.ch"
+      },
+      {
+        "scope": "Juniors C, D & E",
+        "name": "Bryan Martins",
+        "phone": "079 927 42 34",
+        "phoneIntl": "+41799274234",
+        "email": "bryan.martins1998@gmail.com"
+      },
+      {
+        "scope": "Juniors F & École de foot (G)",
+        "name": "Fabio Stefanelli",
+        "phone": "079 261 90 42",
+        "phoneIntl": "+41792619042",
+        "email": "stefanelli.fabio@hotmail.com"
+      },
+      {
+        "scope": "Inscriptions",
+        "name": "Sandrine Botti",
+        "phone": "079 674 02 05",
+        "phoneIntl": "+41796740205",
+        "email": "sandrinebotti@yahoo.fr"
+      }
+    ]
+  }
+}
